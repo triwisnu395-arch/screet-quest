@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Screet Little Adventure ✨</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Stars -->
+    <div id="stars"></div>
+
+    <!-- Shooting Stars -->
+    <div class="shooting-star"></div>
+    <div class="shooting-star star2"></div>
+    <div class="shooting-star star3"></div>
+    <div class="shooting-star star4"></div>
+
+    <!-- Landing Page -->
+    <section class="landing">
+
+        <h1>Haii ✨</h1>
+
+        <p>
+            Aku membuat sesuatu khusus untukmu.
+        </p>
+
+        <p>
+            Tapi sebelum sampai ke akhir,
+            kamu harus menyelesaikan petualangan kecil ini.
+        </p>
+
+        <button id="startBtn">
+            Mulai Petualangan 🚀
+        </button>
+
+    </section>
+
+    <!-- Game Screen -->
+    <section id="gameScreen">
+
+        <h2>⭐ Star Collector</h2>
+
+        <p id="score">
+            Skor: 0 / 15
+        </p>
+
+        <p id="timer">
+            Waktu: 30
+        </p>
+
+        <div id="gameArea"></div>
+
+    </section>
+    <section id="quizIntro">
+
+    <h2>✨ Hebat ✨</h2>
+
+    <p>
+        Kamu berhasil mengumpulkan semua bintang.
+    </p>
+
+    <p>
+        Tapi aku masih punya beberapa hal
+        yang ingin aku tanyakan 🌷
+    </p>
+
+    <button id="quizBtn">
+        Lanjut 🌷
+    </button>
+
+</section>
+<section id="quizScreen">
+
+    <h2 id="questionTitle">
+        ☕ Pertanyaan Pertama
+    </h2>
+
+    <p id="questionText">
+        Kalau bisa ngopi di mana saja di dunia,
+        kamu akan memilih...
+    </p>
+
+    <div class="quiz-options" id="quizOptions">
+
+<button class="answerBtn">☕ Paris, Prancis</button>
+<button class="answerBtn">🏔 Swiss</button>
+<button class="answerBtn">🍝 Italia</button>
+<button class="answerBtn">🗼 Jepang</button>
+<button class="answerBtn">🌸 Korea Selatan</button>
+
+    </div>
+
+</section>
+<section id="confessionScreen">
+
+    <h2>💌 Untuk Kamu</h2>
+
+    <p id="confessionText"></p>
+
+</section>
+
+    <!-- Music -->
+<audio id="bgMusic" loop></audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
